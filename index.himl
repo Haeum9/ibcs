@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>팜하니 | NewJeans 팬페이지</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ font-family:'Noto Sans KR',sans-serif;
+ color:#222;
+ background:linear-gradient(180deg,#f9fbff,#f5f7fb);
+}
+
+h1,h2,h3{
+ font-family:'Plus Jakarta Sans',sans-serif;
+}
+
+.hero{
+ height:95vh;
+ background-image:url('https://upload.wikimedia.org/wikipedia/commons/3/3b/Hanni_2024.jpg');
+ background-size:cover;
+ background-position:center;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ position:relative;
+}
+
+.hero::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ background:linear-gradient(rgba(0,0,0,0.15),rgba(0,0,0,0.45));
+}
+
+.hero-content{
+ position:relative;
+ color:white;
+}
+
+.hero h1{
+ font-size:96px;
+ margin:0;
+ letter-spacing:3px;
+ font-weight:800;
+ text-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+.hero p{
+ font-size:22px;
+ margin-top:14px;
+ text-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+nav{
+ position:sticky;
+ top:0;
+ background:white;
+ display:flex;
+ justify-content:center;
+ gap:34px;
+ padding:18px;
+ font-weight:600;
+ box-shadow:0 6px 20px rgba(0,0,0,0.06);
+ z-index:10;
+}
+
+nav a{
+ text-decoration:none;
+ color:#333;
+ transition:0.25s;
+}
+
+nav a:hover{
+ color:#ff6ea8;
+}
+
+.container{
+ max-width:1150px;
+ margin:auto;
+ padding:90px 20px;
+}
+
+section{
+ margin-bottom:110px;
+}
+
+h2{
+ font-size:40px;
+ margin-bottom:40px;
+ position:relative;
+}
+
+h2::after{
+ content:"";
+ width:70px;
+ height:4px;
+ border-radius:10px;
+ background:linear-gradient(90deg,#ff8fb1,#7ecbff);
+ position:absolute;
+ bottom:-12px;
+ left:0;
+}
+
+.card{
+ background:white;
+ padding:35px;
+ border-radius:22px;
+ box-shadow:0 10px 30px rgba(0,0,0,0.06);
+}
+
+.profile{
+ display:grid;
+ grid-template-columns:260px 1fr;
+ gap:40px;
+ align-items:center;
+}
+
+.profile img{
+ width:100%;
+ border-radius:18px;
+}
+
+.profile ul{
+ list-style:none;
+ padding:0;
+ line-height:2.1;
+}
+
+.profile li{
+ border-bottom:1px solid #eee;
+ padding:7px 0;
+}
+
+.about p{
+ line-height:1.9;
+ margin-bottom:18px;
+}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:22px;
+}
+
+.info-box{
+ background:white;
+ padding:26px;
+ border-radius:18px;
+ box-shadow:0 8px 24px rgba(0,0,0,0.06);
+}
+
+.info-box h3{
+ margin-top:0;
+ color:#ff6ea8;
+}
+
+.timeline{
+ border-left:4px solid #ff8fb1;
+ padding-left:26px;
+}
+
+.timeline-item{
+ margin-bottom:30px;
+}
+
+.timeline-item h3{
+ margin:0;
+ color:#ff6ea8;
+}
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+}
+
+.gallery img{
+ width:100%;
+ border-radius:14px;
+ transition:0.35s;
+}
+
+.gallery img:hover{
+ transform:scale(1.07);
+ box-shadow:0 10px 25px rgba(0,0,0,0.18);
+}
+
+.farm-box{
+ background:linear-gradient(135deg,#ffe8f1,#e8f5ff);
+ padding:45px;
+ border-radius:24px;
+ text-align:center;
+}
+
+button{
+ background:#ff6ea8;
+ color:white;
+ border:none;
+ padding:13px 26px;
+ border-radius:999px;
+ font-family:'Plus Jakarta Sans';
+ font-size:15px;
+ cursor:pointer;
+}
+
+button:hover{
+ transform:scale(1.05);
+}
+
+#farmText{
+ margin-top:22px;
+ font-size:24px;
+ font-weight:700;
+}
+
+footer{
+ margin-top:70px;
+ text-align:center;
+ padding:40px;
+ color:#777;
+ font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="hero-content">
+<h1>HANNI</h1>
+<p>NewJeans • Vocal • Performance</p>
+</div>
+</section>
+
+<nav>
+<a href="#profile">프로필</a>
+<a href="#about">소개</a>
+<a href="#charm">매력</a>
+<a href="#timeline">활동</a>
+<a href="#songs">대표곡</a>
+<a href="#gallery">사진</a>
+<a href="#farm">팜국어</a>
+</nav>
+
+<div class="container">
+
+<section id="profile">
+<h2>프로필</h2>
+
+<div class="card profile">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Hanni_2024.jpg">
+
+<ul>
+<li><b>본명</b> Phạm Ngọc Hân</li>
+<li><b>활동명</b> 하니 (Hanni)</li>
+<li><b>생일</b> 2004년 10월 6일</li>
+<li><b>출생</b> 호주 멜버른</li>
+<li><b>국적</b> 호주 (베트남계)</li>
+<li><b>키</b> 약 162cm</li>
+<li><b>언어</b> 한국어 / 영어 / 베트남어</li>
+<li><b>그룹</b> NewJeans</li>
+<li><b>데뷔</b> 2022년 7월</li>
+<li><b>포지션</b> 보컬 / 퍼포먼스</li>
+<li><b>팬덤</b> Bunnies</li>
+</ul>
+
+</div>
+</section>
+
+<section id="about">
+<h2>하니 소개</h2>
+
+<div class="card about">
+
+<p>
+하니는 글로벌 K‑pop 걸그룹 뉴진스(NewJeans)의 멤버로 밝고 사랑스러운 에너지와 자연스러운 무대 매력으로 유명한 아이돌이다.
+</p>
+
+<p>
+호주 멜버른에서 자랐으며 어릴 때부터 음악과 춤에 관심이 많았다. 데뷔 전에는 K‑pop 커버댄스 팀에서 활동했고 글로벌 오디션을 통해 한국에 와 연습생 생활을 시작했다.
+</p>
+
+<p>
+2022년 뉴진스의 멤버로 데뷔하며 "Attention"과 "Hype Boy"로 큰 화제를 모았고 이후 "Ditto", "OMG", "Super Shy" 등 여러 히트곡으로 전 세계적인 인기를 얻었다.
+</p>
+
+</div>
+</section>
+
+<section id="charm">
+<h2>하니의 매력</h2>
+
+<div class="grid">
+
+<div class="info-box">
+<h3>표정 연기</h3>
+<p>무대에서 자연스럽게 변하는 표정과 눈빛 연기가 강점이며 팬들이 가장 좋아하는 매력 포인트 중 하나이다.</p>
+</div>
+
+<div class="info-box">
+<h3>퍼포먼스</h3>
+<p>뉴진스 멤버 중에서도 춤선이 부드럽고 리듬을 잘 타는 멤버로 평가된다.</p>
+</div>
+
+<div class="info-box">
+<h3>글로벌 소통</h3>
+<p>영어와 한국어를 자유롭게 사용해 해외 팬들과도 자연스럽게 소통한다.</p>
+</div>
+
+<div class="info-box">
+<h3>귀여운 성격</h3>
+<p>팬들 사이에서는 밝고 장난기 있는 성격과 웃음이 많은 모습으로 유명하다.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="timeline">
+<h2>활동 타임라인</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>2019</h3>
+<p>K‑pop 커버댄스 활동</p>
+</div>
+
+<div class="timeline-item">
+<h3>2020</h3>
+<p>HYBE 글로벌 오디션 합격</p>
+</div>
+
+<div class="timeline-item">
+<h3>2022</h3>
+<p>뉴진스 멤버로 데뷔 (Attention / Hype Boy)</p>
+</div>
+
+<div class="timeline-item">
+<h3>2023</h3>
+<p>Ditto · OMG · Super Shy 등 히트곡 활동</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="songs">
+<h2>대표곡</h2>
+
+<div class="grid">
+
+<div class="info-box">
+<h3>Attention</h3>
+<p>뉴진스 데뷔곡으로 큰 화제를 모은 곡.</p>
+</div>
+
+<div class="info-box">
+<h3>Hype Boy</h3>
+<p>중독성 있는 멜로디와 퍼포먼스로 유명한 곡.</p>
+</div>
+
+<div class="info-box">
+<h3>Ditto</h3>
+<p>감성적인 분위기로 글로벌 차트에서 큰 인기를 얻은 곡.</p>
+</div>
+
+<div class="info-box">
+<h3>Super Shy</h3>
+<p>뉴진스 특유의 밝은 분위기가 잘 드러나는 히트곡.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+<h2>하니 사진</h2>
+
+<div class="gallery">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Hanni_2024.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Hanni_NewJeans.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Hanni_stage.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Hanni_NewJeans_event.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Hanni_NewJeans_stage.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Hanni_pham.jpg">
+
+</div>
+</section>
+
+<section id="farm">
+<h2>팜국어</h2>
+
+<div class="farm-box">
+
+<p>하니가 한국어를 배우는 과정에서 만든 귀여운 표현들을 팬들이 "팜국어"라고 부른다.</p>
+
+<button onclick="farm()">팜국어 보기</button>
+
+<p id="farmText"></p>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+Fan‑made Hanni introduction page
+</footer>
+
+<script>
+
+const farms=[
+"준비 갈 완료",
+"뜬겁새로"
+]
+
+function farm(){
+const random=farms[Math.floor(Math.random()*farms.length)]
+document.getElementById("farmText").innerText=random
+}
+
+</script>
+
+</body>
+</html>
